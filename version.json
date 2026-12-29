@@ -1,0 +1,6 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/daxeshpargi4248-del/study-hub-updates/main/StudyHub.apk",
+  "notes": "Initial Study Hub release: offline Sem 1–6 & Lab notes, PDF/file attachments, dark mode, JSON backup, and automatic GitHub updates."
+}
