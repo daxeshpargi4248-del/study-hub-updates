@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.6/StudyHub.apk",
-  "notes": "Locked the GitHub update manifest URL in App Updates so it cannot be edited or cleared accidentally."
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.7/StudyHub.apk",
+  "notes": "Added Sem 6 Botany (Plant Anatomy & Ecology with SVG diagrams & Cheat Sheet) and Sem 2 Chemistry notes from Discord PDFs."
 }
