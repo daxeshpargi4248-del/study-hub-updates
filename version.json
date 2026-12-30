@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.5/StudyHub.apk",
-  "notes": "Converted all 5 official question papers to offline pages: Sem 2 (Digital Electronics, Instrumentation), Sem 3 (Organic & Physical Chemistry), and Sem 4 (Analytical Chemistry)."
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.6/StudyHub.apk",
+  "notes": "Locked the GitHub update manifest URL in App Updates so it cannot be edited or cleared accidentally."
 }
