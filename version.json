@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.4/StudyHub.apk",
-  "notes": "Removed placeholder items without notes (Sem 2 Chem/PPT, Sem 6 Botany/PPT) and hid empty semesters (Sem 1, Sem 5), keeping Drive question papers & Lab STPs."
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.5/StudyHub.apk",
+  "notes": "Converted all 5 official question papers to offline pages: Sem 2 (Digital Electronics, Instrumentation), Sem 3 (Organic & Physical Chemistry), and Sem 4 (Analytical Chemistry)."
 }
