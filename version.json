@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.2/StudyHub.apk",
-  "notes": "Sem 6 Chemistry full offline notes (Units 1–4, Gujarati + English, SVG graphs & Lucas Test table) + instant GitHub update checks (no 5-min cache delay)."
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.3/StudyHub.apk",
+  "notes": "Added 5 offline notes (Sem 2 English, Sem 3 Organic & Physical Chemistry, Sem 4 Analytical Clean Notes & 5-Mark Answers) with SVG diagrams & graphs, and removed progress/studied/completed UI."
 }
