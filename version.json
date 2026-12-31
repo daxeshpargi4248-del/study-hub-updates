@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.8/StudyHub.apk",
-  "notes": "Fixed Sem 6 Chemistry notes (replaced duplicate Sem 2 copy with full 12-page Sem 6 Organic & Physical Chemistry notes: NMR Spectroscopy, Photochemistry, Terpenoids & Alkaloids, Stereochemistry, and 6 light/dark SVG diagrams)."
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.9/StudyHub.apk",
+  "notes": "Renamed Sem 2 card to 'Sem-2 Chemistry' (with automatic migration for existing phones)."
 }
