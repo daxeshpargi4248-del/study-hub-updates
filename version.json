@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.9/StudyHub.apk",
-  "notes": "Renamed Sem 2 card to 'Sem-2 Chemistry' (with automatic migration for existing phones)."
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.10/StudyHub.apk",
+  "notes": "Added 5 Gujarati Answer Key PDFs offline by semester: Sem 2 (Digital Electronics, Instrumentation), Sem 3 (Organic & Physical Chemistry), and Sem 4 (Analytical Chemistry)."
 }
