@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
-  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.10/StudyHub.apk",
-  "notes": "Added 5 Gujarati Answer Key PDFs offline by semester: Sem 2 (Digital Electronics, Instrumentation), Sem 3 (Organic & Physical Chemistry), and Sem 4 (Analytical Chemistry)."
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "apkUrl": "https://github.com/daxeshpargi4248-del/study-hub-updates/releases/download/v1.0.11/StudyHub.apk",
+  "notes": "Converted all 5 Gujarati Answer Keys from bundled PDFs into full offline Study Hub HTML pages with dark mode, A-/A+ scaling, tables, and 44 inline SVG diagrams (APK shrunk back from 1.9 MB to ~450 KB)."
 }
